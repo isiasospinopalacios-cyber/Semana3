@@ -1,0 +1,1 @@
+Mantener un registro de cambios con Git es vital porque permite rastrear la historia del código, facilitando revertir errores al instante, trabajar en equipo en paralelo sin sobreescribir el trabajo de otros, y documentar exactamente qué se modificó, quién lo hizo y por qué.

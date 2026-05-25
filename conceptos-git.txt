@@ -1,0 +1,3 @@
+Repositorio: Es como la carpeta maestra de tu proyecto. No solo guarda tus archivos, sino también todo el historial de cambios que has hecho.
+Commit: Imagínalo como una "foto" o un punto de guardado de tus avances. Cada vez que haces un commit, le dices a Git: "guarda este estado exacto con este mensaje explicativo".
+Push: Es la acción de "empujar" o subir tus commits locales desde tu computadora (o Codespace) al servidor remoto (como GitHub) para que otros los vean o para tener un respaldo en la nube.
